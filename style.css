@@ -2,4 +2,30 @@
    margin: 0;
    padding: 0;
    box-sizing: border-box;
+   list-style: none;
+   text-decoration: none;
 }
+
+.header{
+    background-color: orange;
+}
+
+.display-flex{
+    display: flex;
+}
+
+.container-hr{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.img-hr{
+    width: 100%;
+}
+
+.boolean-logo{
+    width: 150px;
+}
+   
+    
