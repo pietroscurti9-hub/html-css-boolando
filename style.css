@@ -6,6 +6,10 @@
    text-decoration: none;
 }
 
+.text-w{
+    color: white;
+}
+
 .header{
     background-color: orange;
 }
@@ -28,4 +32,10 @@
     width: 150px;
 }
    
+/* main section */
+
+.main-img{
+    
+}
+
     
